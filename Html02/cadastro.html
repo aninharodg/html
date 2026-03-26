@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" 
+        content = "Clínica Especializada em atendimento ágil">
+    <title>Cadastro - Clínica Pitstop</title>
+</head>
+<body>
+    <header>
+        <h1>Clínica Pitstop -  Galeria </h1>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="galeria.html">Galeria</a>
+    </nav>
+<form method="POST">
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label>Nome :</label>
+        <input type="text" name="nome" minlength="2" maxlength="50" autofocus>
+        <br>
+        <br>
+
+        <label>E-mail :</label>
+        <input type="email">
+            <br>
+            <br>
+
+        <label>Telefone:</label>
+        <input type="tel">
+            <br>
+            <br>
+
+        <label for="cpf">CPF:</label>
+        <input type="text" id="cpf" name="cpf"
+        pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00">
+            <br>
+            <br>
+
+        <label>Data de Nascimento:</label>
+        <input type="date">
+            <br>
+            <br>
+
+        <label>Sexo:</label>
+        <br>
+        <input type="radio" name="sexo" value="feminino">Feminino
+        <input type="radio" name="sexo" value="masculino">Masculino
+        <input type="radio" name="sexo" value="nao_dizer">Prefiro não dizer
+            <br>
+            <br>
+        <label>Logradouro</label>
+        <select>
+            <option value="rua">Rua</option>
+            <option value="avenida">Avenida</option>
+            <option value="travessa">Travessa</option>
+        </select>
+            <br>
+            <br>
+        
+        <label>Nome da Rua:</label>
+        <input type="text" name="rua" placeholder="Ex: das Flores">
+            <br>
+            <br>
+
+        <label>Número da Residência:</label>
+        <input type="number" name="numero_residencia" min="1">
+            <br>
+            <br>
+
+        <label>Bairro:</label>
+        <input type="text" name="bairro" placeholder="Ex: Centro">
+            <br>
+            <br>
+
+            <br>
+            <br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Interesses Pessoais:</legend>
+        <input type="checkbox" id="interesse1" name="interesses" value="esportes">
+        <label for="interesse1">Esportes</label>
+
+        <input type="checkbox" id="interesse2" name="interesses" value="musica">
+        <label for="interesse2">Música</label>
+
+        <input type="checkbox" id="interesse3" name="interesses" value="leitura">
+        <label for="interesse3">Leitura</label>
+            <br>
+            <br>
+
+        <label for="arquivo">Enviar arquivo:</label>
+        <input type="file" id="arquivo" name="arquivo">
+            <br>
+        
+        <input type="hidden" name="idUsuario" value="12345">
+            <br>
+        
+        <label for="mensagem">Mensagens</label>
+            <br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="50" placeholder="Escreva aqui."></textarea>
+        <br>
+
+        <input type="submit" value="Enviar">
+    </fieldset>
+
+
+
+</form>
+
+
+</body>
+</html>
